@@ -6,7 +6,7 @@ Rumah bagi penutur, perantau, dan pecinta bahasa Melayu Sambas.
 
 [sambasku.com](https://sambasku.com) · [mail@sambasku.com](mailto:mail@sambasku.com)
 
-**SambasKu** adalah proyek komunitas yang didirikan oleh **[Ibnul Mutaki](https://github.com/iamutaki) (`iamutaki`)**, dengan tujuan mendokumentasikan, melestarikan, dan memperkenalkan bahasa serta pengetahuan lokal Sambas.
+**SambasKu** adalah proyek komunitas dengan tujuan mendokumentasikan, melestarikan, dan memperkenalkan bahasa serta pengetahuan lokal Sambas.
 
 SambasKu dikembangkan secara terbuka dan melibatkan kontribusi komunitas dalam pengumpulan serta pengembangan konten.
 
