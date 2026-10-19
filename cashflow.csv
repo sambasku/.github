@@ -1,3 +1,5 @@
 tanggal,kategori,keterangan,debit,kredit,saldo,mata_uang,periode,bukti
 2026-09-22,purchase,"Pembelian domain sambasku.com via Cloudflare Registrar (1 tahun, 22 Sep 2026-21 Sep 2027)",0,10.45,-193.825,USD,yearly,invoices/20260922_cloudflare.jpg
 2026-09-23,reimburse,Reimburse pembelian domain sambasku.com dari mitra/sponsor Galang Septiadi - untuk pembelian domain (kurs 193.082),200000,,6.125,IDR,one_time,histories/20260922_domain.jpeg
+2026-09-23,purchase,Pembelian Google Developer IAMutaki,0,25 USD,-458.731,USD,yearly,invoices/20260923_google_developer.jpeg
+2026-10-18,reimburse,Reimbursi Pembelian Google Developer dari Rino (Perwakilan JNN),450000,0,-8.731,IDR,yearly,histories/20261019_reimburse_play_console.jpeg

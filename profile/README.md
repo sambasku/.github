@@ -155,6 +155,7 @@ Email yang masuk akan kami baca dan balas. Kalau kerja samanya berlanjut, dokume
 ### Sponsor Saat Ini
 
 - **Galang Septiadi** - Pembelian domain sambasku.com (tahun 2026)
+- **JNN (Jaya Nur Nusantara)** - Biaya Play Console (sekali bayar, bukan langganan)
 
 
 
