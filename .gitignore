@@ -2,3 +2,6 @@
 ._*
 .Spotlight-V100
 .Trashes
+
+# graphify index (generated lokal; jangan commit)
+graphify-out/
