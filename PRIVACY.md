@@ -1,6 +1,6 @@
 # Kebijakan Privasi SambasKu
 
-Terakhir diperbarui: Oktober 2026
+Terakhir diperbarui: 17 Desember 2026
 
 Privasimu penting bagi kami. Dokumen ini menjelaskan data apa yang kami proses di SambasKu, untuk apa, dan hak-hakmu.
 
@@ -35,10 +35,8 @@ Data hanya dipakai untuk:
 
 Beberapa layanan pihak ketiga membantu SambasKu berjalan, dan sebagian datamu diproses oleh mereka sebatas keperluan layanan:
 
-- penyedia hosting untuk situs dan API;
+- Tencent Cloud, untuk hosting situs dan API serta penyimpanan data;
 - Google, melalui Google Play (distribusi aplikasi) dan Firebase Cloud Messaging (notifikasi);
-- Cloudflare, untuk perlindungan dan pengiriman konten;
-- Turso, untuk penyimpanan data;
 - Resend, untuk layanan pengiriman email.
 
 Mereka tidak boleh memakai datamu untuk iklan atau pemasaran.
