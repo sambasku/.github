@@ -1,4 +1,4 @@
-![SambasKu](../banner.png)
+![SambasKu](../Banner_update.png)
 
 # SambasKu
 
